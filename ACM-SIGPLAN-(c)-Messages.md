@@ -50,7 +50,7 @@ Copyright (c) {YEAR} ACM {Other details (ISBN + price?)}
 **Norman - I'm not sure about this one; the 3 choices for (c) message do not line up with the 3 choices for authors (give to ACM, license to ACM, open access). I've used the v2.8 text here, which seems reasonable. The ACM document is not clear what do.**
 
 Permission to make digital or hard copies of part or all of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page. Copyrights for components of this work owned by others than ACM must be honored. For all other uses, contact the owner/author(s).  
-Copyright {YEAR} held by Owner/Author.
+Copyright {YEAR} held by Owner/Author.  
 {Conference Details}  
 Copyright (c) {YEAR} ACM {Other details (ISBN + **no price**)}  
 
