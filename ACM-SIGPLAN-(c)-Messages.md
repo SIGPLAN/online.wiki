@@ -12,7 +12,7 @@ Three main choices:
 |------------------------|---------------------------------------------------------------------------------|
 | `\acmcopyright`        |                                                                                 |
 | `\nonexclusivelicense` | "Copyright is held by the owner/author(s). Publication rights licensed to ACM." |
-| `\permissiontopublish` | "Copyright is held by the owner/author(s). Open access; no cost                 |                             |
+| `\permissiontopublish` | "Copyright is held by the owner/author(s). <BR>Open access; no cost                 |                             |
 
 Other choices:
 
