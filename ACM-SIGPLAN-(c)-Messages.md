@@ -8,11 +8,11 @@ The official policy is here:
 
 Three main choices:
 
-| LaTeX Option           |
-|------------------------|
+| LaTeX Option           | 
+|------------------------|----
 | `\acmcopyright`        |
 | `\nonexclusivelicense` |
-| `\permissiontopublish  |
+| `\permissiontopublish` |
 
 Other choices:
 
@@ -22,6 +22,11 @@ Other choices:
     \authorversion This is the author’s version of a paper copyrighted by the ACM. See text for an explanation.
     \USpublicpermission Authored by U.S. government employee; in public domain.
     \Sunpermission Copyright held by Sun Microsystems, Inc. (Only if already in 2.7)
+
+Warnings:
+
+     `\exclusivelicense` - Warn about this; suggest author wants `nonexclusivelicense`
+
 
 We interpret this as meaning the following
 
