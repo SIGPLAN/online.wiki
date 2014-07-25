@@ -8,11 +8,11 @@ The official policy is here:
 
 Three main choices:
 
-| LaTeX Option           | 
-|------------------------|----
-| `\acmcopyright`        |
-| `\nonexclusivelicense` |
-| `\permissiontopublish` |
+| LaTeX Option           |  Notes
+|------------------------|---------------------------------------------------------------------------------|
+| `\acmcopyright`        |                                                                                 |
+| `\nonexclusivelicense` | "Copyright is held by the owner/author(s). Publication rights licensed to ACM." |
+| `\permissiontopublish` | "Copyright is held by the owner/author(s). Open access; no cost                 |                             |
 
 Other choices:
 
@@ -23,10 +23,9 @@ Other choices:
     \USpublicpermission Authored by U.S. government employee; in public domain.
     \Sunpermission Copyright held by Sun Microsystems, Inc. (Only if already in 2.7)
 
-Warnings:
+Warning about choices:
 
-     `\exclusivelicense` - Warn about this; suggest author wants `nonexclusivelicense`
-
+ * `\exclusivelicense` - Warn about this; suggest author wants `nonexclusivelicense`
 
 We interpret this as meaning the following
 
