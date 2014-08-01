@@ -1,6 +1,6 @@
 ## ACM Copyright policy: Choices available to authors
 
-In the copyright discussion at <http://www.acm.org/publications/policies/copyright_policy> (which is the same as the PDF linked by Andy above), plus the page at <http://authors.acm.org/main.html> I am finding these choices:
+In the copyright discussion at <http://www.acm.org/publications/policies/copyright_policy> (which is the same as the PDF linked by Andy below), plus the page at <http://authors.acm.org/main.html> I am finding these choices:
 
 - Government vs non-government
 
