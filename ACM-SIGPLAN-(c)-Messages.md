@@ -28,6 +28,15 @@ The ACM says
 
 >>To copy otherwise, to republish, to post on servers, or to redistribute to lists, contact the Owner/Author.
 
+### Open questions
+
+*What should be done about the many legacy commands for old copyright language?*
+How about if they continue to work but cause LaTeX warnings?  And they are simply listed in the manual as "The following commands from prior versions of the class are retained for backward compatibility, but they are deprecated."
+(Rationale: don't impede people's abilities to recompile their old papers.)
+
+*How do authors of government works specify this to the LaTeX class?*
+How is it done now?
+
 
 ## ACM information for authors
 
