@@ -1,14 +1,22 @@
-## ACM Copyright policy
+## ACM Copyright policy: Choices available to authors
 
-In the copyright discussion at <http://www.acm.org/publications/policies/copyright_policy> (which is the same as the PDF linked by Andy above), I am finding these choices:
+In the copyright discussion at <http://www.acm.org/publications/policies/copyright_policy> (which is the same as the PDF linked by Andy above), plus the page at <http://authors.acm.org/main.html> I am finding these choices:
 
 - Government vs non-government
 
 For non-government works, 
 
-- Copyright may be held by the ACM
-- Copyright may be held by the author, but the ACM is granted an (exclusive?) license to publish
-- Copyright is held by the author, and the ACM is granted a non-exclusive license to publish (also called "open access")
+- Copyright may be transferred to the ACM, which will "defend" the copyright.
+- Copyright may be retained by the author, but the ACM is granted an exclusive license to publish, which also gives ACM the right but not the obligation to "defend" the work against "improper use by third parties".  (In some places this license is mistakenly labeled "nonexclusive".  We are taking <http://authors.acm.org> as definitive.)
+- Copyright is held by the author, the author also retains all other rights to the work, and the author pays for perpetual open access through the Digital Library.  ACM calls this option the "author-pays" option, and says that it may be coupled with any of these three options:
+
+    - Nonexclusive license to publish
+    - Exclusive license to publish
+    - Copyright transfer
+
+We propose *not* to offer all these choices through the SIGPLAN class---anyone using the SIGPLAN class who opts for the "author-pays" model will automatically confer on ACM a *nonexclusive* license to publish, rather than any of the other choices.   This restriction should be documented in the manual, and authors who don't like it should be instructed to complain to the SIGPLAN Executive Committee.
+
+### Consequences of choices: language in the copyright space
 
 The ACM says
 
