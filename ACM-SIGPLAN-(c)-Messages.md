@@ -69,7 +69,7 @@ Warning about old (v2.8) choices:
 Permission to make digital or hard copies of part or all of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page. Copyrights for components of this work owned by others than ACM must be honored. Abstracting with credit is permitted. To copy otherwise, to republish, to post on servers, or to redistribute to lists, requires prior specific permission and/or a fee. Request permissions from permissions@acm.org or Publications Dept., ACM, Inc., fax +1 (212) 869-0481.  
 {Conference name, dates, location}  
 Copyright (c) {YEAR} ACM {Other details (ISBN + price?)}  
-DOI: `http://dx.doi.org/10.1145/`*rest-of-DOI*
+`http://dx.doi.org/10.1145/`*rest-of-DOI*  
 
 
 ## `\publicationrights{licensed}`
@@ -78,26 +78,15 @@ Permission to make digital or hard copies of part or all of this work for person
 Copyright {YEAR} held by Owner/Author. Publication Rights Licensed to ACM  
 {Conference name, dates, location}  
 Copyright (c) {YEAR} ACM {Other details (ISBN + price?)}  
-DOI: `http://dx.doi.org/10.1145/`*rest-of-DOI*
+`http://dx.doi.org/10.1145/`*rest-of-DOI*  
 
 ##  `\publicationrights{author-pays}`
 
 Permission to make digital or hard copies of part or all of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page. Copyrights for third-party components of this work must be honored. For all other uses, contact the Owner/Author.  
-{Conference name, dates, location}
-[year] Copyright held by the Owner/Author.
-ACM ISBN/yy/mm
-DOI: `http://dx.doi.org/10.1145/`*rest-of-DOI*
-
-
-**Norman - I'm not sure about this one; the 3 choices for (c) message do not line up with the 3 choices for authors (give to ACM, license to ACM, open access). I've used the v2.8 text here, which seems reasonable. The ACM document is not clear what do.**
-
-Permission to make digital or hard copies of part or all of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page. Copyrights for components of this work owned by others than ACM must be honored. For all other uses, contact the owner/author(s).  
-Copyright {YEAR} held by Owner/Author.  
-{Conference Details}  
-Copyright (c) {YEAR} ACM {Other details (ISBN + **no price**)}  
-`http://dx.doi.org/10.1145/`*rest-of-DOI*
-
-**Andy: I'm not sure if open-access papers have a DOI.**
+{Conference name, dates, location}  
+{Year} Copyright held by the Owner/Author.  
+ACM ISBN/yy/mm  
+`http://dx.doi.org/10.1145/`*rest-of-DOI*  
 
 ## Background Documents
 
