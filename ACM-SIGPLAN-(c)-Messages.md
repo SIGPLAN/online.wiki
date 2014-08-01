@@ -1,20 +1,52 @@
-The official policy is here:
-    
+## ACM Copyright policy
 
-  * https://github.com/SIGPLAN/online/blob/master/background/ACM%20Author%20Rights%20and%20Publishing%20Policy.pdf
-  * http://www.acm.org/publications/policies/copyright_policy
+In the copyright discussion at <http://www.acm.org/publications/policies/copyright_policy> (which is the same as the PDF linked by Andy above), I am finding these choices:
 
-The guidelines given to authors of accepted papers are at http://authors.acm.org
+- Government vs non-government
 
-## Options
+For non-government works, 
 
-Three main choices:
+- Copyright may be held by the ACM
+- Copyright may be held by the author, but the ACM is granted an (exclusive?) license to publish
+- Copyright is held by the author, and the ACM is granted a non-exclusive license to publish (also called "open access")
 
-| LaTeX Option           |  Notes
-|------------------------|---------------------------------------------------------------------------------|
-| `\acmcopyright`        | Copyright ACM                                                                   |
-| `\nonexclusivelicense` | Copyright is held by the owner/author(s). <BR>Publication rights licensed to ACM. |
-| `\openaccess`          | Copyright is held by the owner/author(s). <BR>**(Open access; no cost)**            |                             
+The ACM says
+
+>The Publication Notice is typically preceded or followed by the following Permissions Statement that informs readers of free uses they may make without requesting permission and directing them to the appropriate place to request permission for other types of re-use:
+
+>>Permission to make digital or hard copies of part or all of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page. Copyrights for components of this work owned by others than ACM must be honored. Abstracting with credit is permitted. To copy otherwise, to republish, to post on servers, or to redistribute to lists, requires prior specific permission and/or a fee. Request permissions from permissions@acm.org or Publications Dept., ACM, Inc., fax +1 (212) 869-0481.
+
+>For nonexclusive licenses, the penultimate sentence of the Permissions Statement is deleted and the last sentence is altered as follows:
+
+>>To copy otherwise, to republish, to post on servers, or to redistribute to lists, contact the Owner/Author.
+
+
+## ACM information for authors
+
+At <http://authors.acm.org/main.html>, which is different from the PDF linked by Andy above, but was sent to me by ACM "Rights Review", I am finding three choices:
+
+- "ACM's traditional copyright transfer agreement"
+
+- "An exclusive licensing agreement"
+
+- "ACM's author-pays option"
+
+
+## Proposal for the SIGPLAN class
+
+We propose that the SIGPLAN LaTeX class support these three choices as follows:
+
+    \publicationrights{transferred}
+    \publicationrights{licensed}
+    \publicationrights{author-pays}
+
+The default should be `licensed`.
+
+The DOI information might be
+
+    \copyrightdoi{...}
+
+And all of this info should appear in Section 3.2 of the authors' guide, whose title should be changed to **Conference and paper information and publication rights**.
 
 Other legacy choices:
 
@@ -27,8 +59,8 @@ Other legacy choices:
 
 Warning about old (v2.8) choices:
 
- * `\exclusivelicense` - Warn about this; suggest author wants `nonexclusivelicense`
- * `\permissiontopublish` - Wan about this; suggest author wants `openaccess`
+ * `\exclusivelicense` - Warn about this; suggest author wants `\publicationrights{licensed}`
+ * `\permissiontopublish` - Wan about this; suggest author wants `\publicationrights{author-pays}`
 
 # Text examples
 
@@ -59,3 +91,15 @@ Copyright (c) {YEAR} ACM {Other details (ISBN + **no price**)}
 `http://dx.doi.org/10.1145/`*rest-of-DOI*
 
 **Andy: I'm not sure if open-access papers have a DOI.**
+
+## Background Documents
+
+The official policy is here:
+    
+
+  * https://github.com/SIGPLAN/online/blob/master/background/ACM%20Author%20Rights%20and%20Publishing%20Policy.pdf
+  * http://www.acm.org/publications/policies/copyright_policy
+
+The guidelines given to authors of accepted papers are at http://authors.acm.org
+
+
