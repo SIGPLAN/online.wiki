@@ -34,9 +34,13 @@ The ACM says
  
 These should continue to work but cause LaTeX warnings. And they are simply listed in the manual as "The following commands from prior versions of the class are retained for backward compatibility, but they are deprecated.
 
- *How do authors of government works specify this to the LaTeX class?*
+ * How do authors of government works specify this to the LaTeX class?*
 
 Using the legacy options. Later, we will migrate the useful ones to the new `publicationrights` API.
+
+ * What about the unauthorized `\exclusivelicense` and`\permissiontopublish`?
+
+Include these old (v2.8) choices as well, but fail with a message (because the old text was wrong).
 
 ## ACM information for authors
 
@@ -76,10 +80,10 @@ Other legacy choices:
  * `\USpublicpermission` Authored by U.S. government employee; in public domain.
  * `\Sunpermission` Copyright held by Sun Microsystems, Inc. (Only if already in 2.7)
 
-Include the old (v2.8) choices as well, but use the new text.
+Include the old (v2.8) choices as well, but fail with a message (because the old text was wrong).
 
- * `\exclusivelicense` - Warn about this; suggest author wants `\publicationrights{licensed}`
- * `\permissiontopublish` - Wan about this; suggest author wants `\publicationrights{author-pays}`
+ * `\exclusivelicense` - Fail; suggest author wants `\publicationrights{licensed}`
+ * `\permissiontopublish` - Fail; suggest author wants `\publicationrights{author-pays}`
 
 # Text examples
 
