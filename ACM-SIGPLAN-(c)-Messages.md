@@ -28,15 +28,15 @@ The ACM says
 
 >>To copy otherwise, to republish, to post on servers, or to redistribute to lists, contact the Owner/Author.
 
-### Open questions
+### General Questions
 
-*What should be done about the many legacy commands for old copyright language?*
-How about if they continue to work but cause LaTeX warnings?  And they are simply listed in the manual as "The following commands from prior versions of the class are retained for backward compatibility, but they are deprecated."
-(Rationale: don't impede people's abilities to recompile their old papers.)
+ * What should be done about the many legacy commands for old copyright language?*
+ 
+These should continue to work but cause LaTeX warnings. And they are simply listed in the manual as "The following commands from prior versions of the class are retained for backward compatibility, but they are deprecated.
 
-*How do authors of government works specify this to the LaTeX class?*
-How is it done now?
+ *How do authors of government works specify this to the LaTeX class?*
 
+Using the legacy options. Later, we will migrate the useful ones to the new `publicationrights` API.
 
 ## ACM information for authors
 
@@ -65,7 +65,9 @@ The DOI information might be
 
 And all of this info should appear in Section 3.2 of the authors' guide, whose title should be changed to **Conference and paper information and publication rights**.
 
-Other legacy choices:
+Other legacy choices: 
+
+(Issue warnings)
 
  * `\ACMCanadapermission` ACM copyright; equal interest by the Crown in Right of Canada.
  * `\ACMUSpermission` ACM copyright; U.S. government has the right to publish.
@@ -74,7 +76,7 @@ Other legacy choices:
  * `\USpublicpermission` Authored by U.S. government employee; in public domain.
  * `\Sunpermission` Copyright held by Sun Microsystems, Inc. (Only if already in 2.7)
 
-Warning about old (v2.8) choices:
+Include the old (v2.8) choices as well, but use the new text.
 
  * `\exclusivelicense` - Warn about this; suggest author wants `\publicationrights{licensed}`
  * `\permissiontopublish` - Wan about this; suggest author wants `\publicationrights{author-pays}`
