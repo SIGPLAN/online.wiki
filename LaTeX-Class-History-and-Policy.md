@@ -71,5 +71,5 @@ use, e.g.,
     \documentclass[options]{pldi2014}
 
 Such program chairs may wish to consult 
-[*LaTeX 2e for Class and Package Writers](http://latex-project.org/guides/clsguide.pdf) and to be aware of
+[*LaTeX 2e for Class and Package Writers*](http://latex-project.org/guides/clsguide.pdf) and to be aware of
 such LaTeX commands as `\PassOptionsToClass` and `\LoadClass`.
